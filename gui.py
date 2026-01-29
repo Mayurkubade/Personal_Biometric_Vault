@@ -3,9 +3,7 @@ from tkinter import messagebox
 import threading
 import os
 
-# Import backend flows
 from main import enrollment_flow, authentication_flow, owner_enrolled
-
 
 class BiometricVaultGUI:
     def __init__(self, root):
@@ -14,7 +12,6 @@ class BiometricVaultGUI:
         self.root.geometry("420x300")
         self.root.resizable(False, False)
 
-        # Title
         self.title_label = tk.Label(
             root,
             text="PERSONAL AI BIOMETRIC VAULT",
@@ -22,7 +19,6 @@ class BiometricVaultGUI:
         )
         self.title_label.pack(pady=20)
 
-        # Status label
         self.status_label = tk.Label(
             root,
             text="Status: Vault Locked",
@@ -31,7 +27,6 @@ class BiometricVaultGUI:
         )
         self.status_label.pack(pady=10)
 
-        # Enroll button
         self.enroll_btn = tk.Button(
             root,
             text="Enroll Owner",
@@ -40,8 +35,7 @@ class BiometricVaultGUI:
             command=self.start_enrollment
         )
         self.enroll_btn.pack(pady=10)
-
-        # Authenticate button
+        
         self.auth_btn = tk.Button(
             root,
             text="Authenticate",
