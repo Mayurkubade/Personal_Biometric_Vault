@@ -1,0 +1,19 @@
+# Core dependencies for Personal Biometric Vault
+
+# Computer Vision - Face and Eye Detection
+opencv-python>=4.5.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# Audio Recording
+sounddevice>=0.4.0
+
+# Audio Processing - Voice Feature Extraction (MFCC)
+librosa>=0.9.0
+
+# Hand Gesture Recognition
+mediapipe>=0.10.0
+
+# Text-to-Speech
+pyttsx3>=2.90
