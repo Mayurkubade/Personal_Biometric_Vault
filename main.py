@@ -49,12 +49,12 @@ def authentication_flow():
     gesture_ok, _ = auth_gesture()
     if not gesture_ok:
         print("\n[ VAULT ] ACCESS DENIED")
-        speak("Access denied") 
         return
 
     print("\n===================================")
     print("  VAULT UNLOCKED – ACCESS GRANTED")
     print("===================================")
+
 
 def main():
     print("===================================")
